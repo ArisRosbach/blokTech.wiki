@@ -7,7 +7,7 @@ Wanneer je een idee hebt over je algemene concept, maak het concreet door een sp
 4.	Wanneer ik gematcht wil worden met een dier uit het asiel, wil ik kunnen aangeven dat ik een hond of konijn wil, zodat ik wordt toegewezen aan een leuke hond of konijn en niet zomaar aan elk dier.
 5.	Nadat ik gematcht ben met een hond die ik graag zou willen adopteren, wil ik alle informatie over dit dier kunnen inzien, zodat ik zeker ben over mijn keuze om dit dier te adopteren.
 
-**Reguirement list:** <br>
+**Requirement list:** <br>
 > Must haves:<br>
 1.	De gebruiker moet een account kunnen aanmaken
 2.	De gebruiker moet zijn profiel kunnen inzien

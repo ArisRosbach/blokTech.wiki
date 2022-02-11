@@ -14,11 +14,12 @@ Wanneer je een idee hebt over je algemene concept, maak het concreet door een sp
 3.	De gebruiker moet gegevens binnen zijn profiel kunnen wijzigen
 4.	De gebruiker moet karaktereigenschappen over zichzelf kunnen invullen
 5.	De gebruiker moet kunnen aangeven wat voor een dier die naar opzoek is
-6.	De gebruiker moet gematcht kunnen worden met dieren die bij de gebruiker passen
-7.	De gebruiker moet een match kunnen afwijzen zodat die een nieuwe match krijgt
-8.	De gebruiker moet informatie over een dier kunnen inzien wanneer er een match is <br>
+6.	De gebruiker moet alleen zijn voorkeuren zien bij de dieren die die te zien krijgt
+7.	De gebruiker moet gematcht kunnen worden met dieren die bij de gebruiker passen
+8.	De gebruiker moet een match kunnen afwijzen zodat die een nieuwe match krijgt
+9.	De gebruiker moet informatie over een dier kunnen inzien wanneer er een match is <br>
 > Should haves: <br>
-9.	De gebruiker moet kunnen aangeven dat die een dier zoekt uit een asiel in de buurt
-10.	De gebruiker moet een geslaagde match krijgen met een dier uit het asiel zodat die deze kan adopteren <br>
+10.	De gebruiker moet kunnen aangeven dat die een dier zoekt uit een asiel in de buurt
+11.	De gebruiker moet een geslaagde match krijgen met een dier uit het asiel zodat die deze kan adopteren <br>
 > Could haves: <br>
-11.	De gebruiker kan suggesties van andere soort dieren krijgen ondanks diegene zijn voorkeur
+12.	De gebruiker kan suggesties van andere soort dieren krijgen ondanks diegene zijn voorkeur

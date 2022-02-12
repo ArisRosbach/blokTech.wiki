@@ -1,0 +1,5 @@
+## Concept
+* [Ideeën en Concepten](https://github.com/ArisRosbach/blokTech/wiki/Idee%C3%ABn-en-Concepten)
+* [Job Stories & Requirement list](https://github.com/ArisRosbach/blokTech/wiki/Job-Stories-&-Requirement-list)
+* [Feature & Onderzoek](https://github.com/ArisRosbach/blokTech/wiki/Feature-&-onderzoek)
+* [Wireframes](https://github.com/ArisRosbach/blokTech/wiki/Wireframes)

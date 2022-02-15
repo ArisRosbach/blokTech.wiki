@@ -13,7 +13,4 @@ Dieren uit het asiel koppelen aan toekomstige baasjes. -> Hierbij kun je je eige
 
 **De doelgroep**<br>
 Dit kan iedereen zijn die een huisdier wilt. Van een koppel met 3 kinderen die hun gezin compleet willen maken, tot een ouder iemand die opzoek is naar gezelschap. Uit een [Scriptie van Esther Spoormans](https://www.greeni.nl/iguana/CMS.MetaDataEditDownload.cls?file=2:143675:1) uit 2017 komt naar voren dat de doelgroep van asielen en opvangcentra tussen de 20 en 64 jaar is. Van de leeftijdsgroep 65 t/m 79 jaar heeft 63% van de asielen aangegeven dit tot de doelgroep te rekenen.<br>
-Hierbij moeten deze doelgroep wel al onderzoek gedaan hebben naar de gevolgen als je een dier in huis neemt. Ze moeten bekend zijn met de consequenties en zeker zijn van hun keuze. Daarnaast moeten ze akkoord gaan met de voorwaarden van het asiel waarvan ze een dier adopteren. <br>
-https://www.greeni.nl/iguana/CMS.MetaDataEditDownload.cls?file=2:143675:1 <br>
-https://www.licg.nl/het-aanschaffen-van-een-huisdier/ <br>
-https://www.schuthok.nl/asiel/voorwaarden/ 
+Hierbij moeten deze doelgroep wel al onderzoek gedaan hebben naar de [gevolgen](https://www.licg.nl/het-aanschaffen-van-een-huisdier/) als je een dier in huis neemt. Ze moeten bekend zijn met de consequenties en zeker zijn van hun keuze. Daarnaast moeten ze vaak akkoord gaan met de [voorwaarden](https://www.schuthok.nl/asiel/voorwaarden/) van het asiel waarvan ze een dier adopteren. <br>

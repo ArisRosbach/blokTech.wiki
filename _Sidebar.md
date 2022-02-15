@@ -3,3 +3,6 @@
 * [Job Stories & Requirement list](https://github.com/ArisRosbach/blokTech/wiki/Job-Stories-&-Requirement-list)
 * [Feature & Onderzoek](https://github.com/ArisRosbach/blokTech/wiki/Feature-&-onderzoek)
 * [Wireframes](https://github.com/ArisRosbach/blokTech/wiki/Wireframes)
+
+## Configuration
+* [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)

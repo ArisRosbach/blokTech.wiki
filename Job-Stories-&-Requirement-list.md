@@ -1,4 +1,4 @@
-**Opdracht**<br>
+**Opdracht:**<br>
 Wanneer je een idee hebt over je algemene concept, maak het concreet door een specifieke feature te kiezen. Maak 5 jobstories en split deze vervolgens op tot een requirement list. Sketch een wireflow van de interface.
 
 **Jobstories:** <br>

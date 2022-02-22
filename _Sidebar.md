@@ -8,4 +8,4 @@
 * [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
 
 ## Serverside
-* [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Template-engine)
+* [Templating engine](https://github.com/ArisRosbach/blokTech/wiki/Templating-engine)

@@ -12,7 +12,7 @@ Voorbeelden hiervan zijn:
 
 <br>
 Bij deze voorbeelden zie je goed wat er gedaan is, en kan ik dus goed mijn versie beheer bijhouden. Ik zal de messages dan ook met kleine letters beginnen en geen punten of andere tekens gebruiken aan het eind van een zin. <br>
-Daarnaast wil ik het verder gewoon heel erg simpel voor mezelf houden. Ik ga pas branches gebruiken wanneer ik me helemaal op mijn gemak voel binnen git en github. En issues gebruik ik nu vooral voor het registreren dat ik klaar ben met het huiswerk. Of ik krijg er feedback van anderen wat ik wel handig vind werken.
+Daarnaast wil ik het verder gewoon heel erg simpel voor mezelf houden. Ik ga pas branches gebruiken wanneer ik me helemaal op mijn gemak voel binnen git en github. En issues gebruik ik nu vooral voor het registreren dat ik klaar ben met het huiswerk. Of ik krijg er feedback van anderen wat ik wel handig vind werken. <br> <br>
 
 https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/ <br>
 https://cbea.ms/git-commit/ <br>

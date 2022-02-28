@@ -5,8 +5,8 @@ Kijk gewoon hoe je het het leukst vindt om git op de terminal te gebruiken.
 Ik wil dat mijn git strategy vooral eenvoudig en makkelijk te gebruiken wordt. 
 Hierbij wil ik duidelijke commit messages schrijven. Zo zal ik benoemen wat er gewijzigd of toegevoegd wordt en voor welk vak het het huiswerk is. Dit is dan ook makkelijk te begrijpen voor een buitenstaander of toekomstige teamgenoten. 
 Voorbeelden hiervan zijn: 
--	“huiswerk backend week 1”
--	“feedback verwerkt huiswerk backend week 1”
+-	“huiswerk be week 1”
+-	“feedback verwerkt huiswerk be week 1”
 -	“add README.md”
 -	“edited README.md”
 

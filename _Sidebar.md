@@ -6,6 +6,7 @@
 * [Wireframes](https://github.com/ArisRosbach/blokTech/wiki/Wireframes)
 
 ## Configuration
+* [README & LICENSE onderzoek](https://github.com/ArisRosbach/blokTech/wiki/README-&-LICENSE-onderzoek)
 * [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
 
 ## Serverside

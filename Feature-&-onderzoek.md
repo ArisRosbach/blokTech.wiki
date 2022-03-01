@@ -7,7 +7,7 @@ En wanneer zelfs dat gelukt is dat ik kan gaan kijken of je ook kan filteren op 
 
 De requirements die daarbij horen zijn:
 > Must haves:
-1.	De gebruiker moet een account kunnen aanmaken
+1.	De gebruiker moet op filteren kunnen klikken.
 2.	De gebruiker moet kunnen aangeven dat die opzoek ik naar een hond.
 3.	De gebruiker moet bij zijn potentiële matches alleen honden te zien krijgen
 > Could haves

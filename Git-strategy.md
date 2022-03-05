@@ -8,8 +8,9 @@ Voorbeelden hiervan zijn:
 -	“huiswerk be week 1 compleet”
 -	“feedback verwerkt huiswerk be week 1”
 -	“opdr serve be week 1”
--	“add README.md”
--	“edited README.md”
+-	“aanmaken README.md”
+-	“aanpassing README.md”
+-	“toevoeging nieuwe images”
 
 <br>
 Bij deze voorbeelden zie je goed wat er gedaan is, en kan ik dus goed mijn versie beheer bijhouden. Ik zal de messages dan ook met kleine letters beginnen en geen punten of andere tekens gebruiken aan het eind van een zin. <br>

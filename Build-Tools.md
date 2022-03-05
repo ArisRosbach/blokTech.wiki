@@ -1,4 +1,4 @@
-**Opdracht: ** <br>
+**Opdracht:** <br>
 Build tools zijn aanvullende tools die je in je project kunt gebruiken en worden meestal gebruikt voor het automatiseren van taken of het transformeren van code. <br>
 Onderzoek minstens 1 build tool om te implementeren.
 

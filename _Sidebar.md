@@ -9,6 +9,7 @@
 * [README & LICENSE](https://github.com/ArisRosbach/blokTech/wiki/README-&-LICENSE-onderzoek)
 * [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
 * [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
+* [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor)
 
 ## Serverside
 * [Templating engine](https://github.com/ArisRosbach/blokTech/wiki/Templating-engine)

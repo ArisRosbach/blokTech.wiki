@@ -10,6 +10,7 @@
 * [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
 * [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
 * [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor)
+* [Linters & Formatters](https://github.com/ArisRosbach/blokTech/wiki/Linters-&-Formatters)
 
 ## Serverside
 * [Templating engine](https://github.com/ArisRosbach/blokTech/wiki/Templating-engine)

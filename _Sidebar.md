@@ -15,3 +15,4 @@
 
 ## Serverside
 * [Templating engine](https://github.com/ArisRosbach/blokTech/wiki/Templating-engine)
+* [Database Structure](https://github.com/ArisRosbach/blokTech/wiki/Database-Structure)

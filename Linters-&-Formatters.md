@@ -17,7 +17,7 @@ Een formatter zorgt ervoor dat je code er automatisch mooi uit komt te zien. Ik 
 Door een formatter te gebruiken zorg je ervoor dat je code overdraagbaar wordt. Anderen kunnen je code gemakkelijker begrijpen wanneer deze is gemaakt volgens bepaalde code regels. Maar niet alleen het begrijpen wordt er makkelijker van, zo kunnen andere ontwikkelaars ook verder met jouw code werken. Vooral handig wanneer je in een team samenwerkt aan 1 applicatie.
 
 Ik gebruik _Beautify_ dus al. Het jammere is dat je niet zelf echt de mogelijkheid heb om de stijl die je wilt gebruiken aan te passen. Echter ben ik er wel tevreden mee. Er is een reden waarom Beautify deze format aanhoud, dat betekend dat het werkt en dus duidelijk is. <br>
-Wel heb ik nog gekeken naar _Prettier_, maar ik houd het op _Beautify_.
+Wel heb ik nog gekeken naar _Prettier_ waarbij je dus wel zelf de stijl kunt aanpassen, maar ik houd het op _Beautify_. Deze is makkelijk te gebruiken en ook direct te gebruiken wat ik juist erg fijn vind.
 
 https://medium.com/@ryconoclast/why-you-should-use-a-code-formatter-4f02dd40db14 <br>
 https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify <br>

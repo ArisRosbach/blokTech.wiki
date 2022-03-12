@@ -12,6 +12,7 @@
 * [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor)
 * [Linters & Formatters](https://github.com/ArisRosbach/blokTech/wiki/Linters-&-Formatters)
 * [Build Tools](https://github.com/ArisRosbach/blokTech/wiki/Build-Tools)
+* [Deployment](https://github.com/ArisRosbach/blokTech/wiki/Deployment)
 
 ## Serverside
 * [Templating engine](https://github.com/ArisRosbach/blokTech/wiki/Templating-engine)

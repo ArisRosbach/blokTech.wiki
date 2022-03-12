@@ -2,7 +2,7 @@
 Er zijn talloze tools beschikbaar die je helpen bij het ‘opschonen’ van je code, zoals linters. beautifiers, en (type-)checkers. Grofweg worden ze onderverdeeld in twee categorieën: linters en formatters. <br>
 Onderzoek wat ze doen en welke jij gaat installeren.
 
-**Linters**
+**Linters** <br>
 In het kort is een linters een tool om je te helpen je code te verbeteren. Dit kan voor verschillende code, maar de meeste worden gebruikt voor JavaScript. <br>
 Wanneer je JavaScript schrijft in VSCode zijn er verschillende manieren om te zorgen dat je code syntactically correct is en overeenstemt met de huidige best practices. Met een linter kun je je code controlleren op syntax errors, het zal je fouten markeren waardoor je deze snel kunt vinden en oplossen. 
 Een veelgebruikte linter is ESlint. Deze kan je code zowel opmaken als analyseren om suggesties voor verbetering te doen. Het is ook configureerbaar. Dit betekent dat je kunt aanpassen hoe uw code wordt geëvalueerd.

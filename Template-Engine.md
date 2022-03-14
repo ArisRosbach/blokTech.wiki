@@ -1,5 +1,5 @@
 **Opdracht:** <br>
-Nu ik een server in gebruik heb is het de bedoeling om dynamische HTML naar de client te sturen met behulp van een Tamplate engine. 
+Nu ik een server in gebruik heb is het de bedoeling om dynamische HTML naar de client te sturen met behulp van een Template engine. 
 Hiervoor heb ik verschillende engines onderzocht en bekeken wat de verschillen zijn. Om vervolgens een keuze te maken welke ik wil gaan gebruiken en installeren.
 
 Zo heb ik gekeken naar [pug](https://pugjs.org/api/getting-started.html), [ejs](https://ejs.co/) en [hbs](https://handlebarsjs.com/). 

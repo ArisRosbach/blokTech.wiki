@@ -1,0 +1,24 @@
+**Opdracht:** <br>
+Doe onderzoek naar progressieve verbetering. Bedenk vervolgens het onderdeel dat je tijdens dit project wilt bouwen. Zoek hierbij inspiratie en bedenk wat er dan gebeurd als JavaScript is uitgeschakeld. Zal het dan netjes degraderen naar HTML & CSS?
+
+Eerst is het belangrijk om te begrijpen wat progressive enhancement is. <br>
+In 2008 publiceerde Aaron Gustafson “Understanding Progressive Enhancement” bij A List Apart. Hij zette progressieve verbeteringen voorop in het denken van websontwikkelaars. Wat het eigenlijk inhoud is dat je problemen voorkomt in je ontwerp. Het helpt je ook met incompatibiliteiten met browsers de bestrijden. <br>
+Soms ondersteunen browsers niet altijd alles wat je maar maakt en ontwerpt. Door progressive enhancement te gebruiken denk je eerst na hoe het zo minimaal mogelijk kan werken om het vervolgens verder te verbeteren en uit te breiden.
+
+Een voorbeeld is een roltrap. Wanneer die werkt is het ideaal, je hoeft niet meer te bewegen om naar boven te komen. Maar wanneer de roltrap niet meer werkt is die nog steeds functioneel. Het is dan gewoon een stilstaande trap.
+
+Met dit idee in het achterhoofd moet je dus ook gaan ontwerpen. Een aantal voorbeelden hiervan zijn bijvoorbeeld webfonts. Je kan in de CSS benoemen welke font er moet worden gebruikt zodra de eerste keus niet wordt ondersteund. Dit kun je net zo vaak doen tot je bij een font komt die altijd wordt ondersteund door elk systeem. Zo kun je ook al voorwaarden stellen aan een formulier met html elementen en css. <br>
+Hier wil ik me binnen mijn applicatie op gaan richten. Wanneer een gebruiker een formulier niet invult maar wel wilt versturen wil ik dit tegenhouden tot er wel iets is ingevuld of aangeklikt. 
+
+Dit kun je voor elkaar krijgen met het HTML element _required_. Dit zet je in de input neer. Wanneer er dan op de submit button wordt geklikt zal er een standaard melding komen met dat je eerst een optie moet selecteren of een veld moet invullen. Vervolgens kun je in de css met _:valid_ en _:invalid_ deze errors nog extra vormgeven. <br>
+HTML wordt haast overal door ondersteund dus zal elke gebruiker van de applicatie gebruik kunnen maken van het formulier en daar bijbehorende foutmeldingen ontvangen. <br> 
+Daarna kun je _required_ overschrijven met JavaScript. Dit doe je met behulp van _.removeAttribute_. Want wanneer JavaScript wel ondersteund wordt wil je de gebruikerservaring verbeteren met JavaScript. <br>
+Met JavaScript kun je namelijk extra goed zo’n submit button tegenhouden en nagaan of er nog iets ontbreekt aan het formulier. Daarnaast kun je er extra vormgeving aan toevoegen met EventListeners en de bijbehorende classes in de CSS. 
+ <br>
+Wanneer JavaScript wel ondersteund wordt zal de gebruikerservaring nog progressiever verbeterd worden. 
+
+https://www.quirksmode.org/blog/archives/2021/02/progressive_enh_1.html <br>
+https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/ <br>
+https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/ <br>
+https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/required <br>
+https://www.codeproject.com/Tips/757446/Removing-HTML-Required-Attribute-with-JavaScript

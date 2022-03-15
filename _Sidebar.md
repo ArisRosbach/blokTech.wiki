@@ -8,9 +8,9 @@
 ## Configuration
 * [README & LICENSE](https://github.com/ArisRosbach/blokTech/wiki/README-&-LICENSE)
 * [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
-* [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
 * [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor)
 * [Linters & Formatters](https://github.com/ArisRosbach/blokTech/wiki/Linters-&-Formatters)
+* [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
 * [Deployment](https://github.com/ArisRosbach/blokTech/wiki/Deployment)
 
 ## Serverside

@@ -10,7 +10,6 @@
 * [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
 * [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor)
 * [Linters & Formatters](https://github.com/ArisRosbach/blokTech/wiki/Linters-&-Formatters)
-* [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
 * [Deployment](https://github.com/ArisRosbach/blokTech/wiki/Deployment)
 
 ## Server-side
@@ -18,3 +17,5 @@
 * [Database Structure](https://github.com/ArisRosbach/blokTech/wiki/Database-Structure)
 
 ## Client-side
+* [Progressive Enhancement](https://github.com/ArisRosbach/blokTech/wiki/Progressive-Enhancement)
+* [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)

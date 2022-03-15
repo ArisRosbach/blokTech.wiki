@@ -8,6 +8,7 @@ Wanneer je JavaScript schrijft in VSCode zijn er verschillende manieren om te zo
 Een veelgebruikte linter is ESlint. Deze kan je code zowel opmaken als analyseren om suggesties voor verbetering te doen. Het is ook configureerbaar. Dit betekent dat je kunt aanpassen hoe uw code wordt geëvalueerd.
 
 https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/ <br>
+https://eslint.org/ <br>
 https://www.digitalocean.com/community/tutorials/linting-and-formatting-with-eslint-in-vs-code <br>
 https://eslint.org/docs/user-guide/getting-started 
 

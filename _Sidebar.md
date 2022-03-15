@@ -13,6 +13,8 @@
 * [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
 * [Deployment](https://github.com/ArisRosbach/blokTech/wiki/Deployment)
 
-## Serverside
+## Server-side
 * [Template engine](https://github.com/ArisRosbach/blokTech/wiki/Template-Engine)
 * [Database Structure](https://github.com/ArisRosbach/blokTech/wiki/Database-Structure)
+
+## Client-side

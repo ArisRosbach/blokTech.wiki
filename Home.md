@@ -1,6 +1,5 @@
-# Welkom bij mijn blokTech wiki!
-Author: Aris Rosbach <br>
-Studentnummer: 500800470
+# Hi!
+Welkom in de wiki van deze repository!
 
 ## Wat ga je hier vinden
 In deze Wiki vind je alle documentatie die ik heb bijgehouden voor het maken van mijn matching applicatie. <br>

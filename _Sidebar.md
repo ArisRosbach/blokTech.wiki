@@ -1,3 +1,6 @@
+# Inhoudsopgave:
+* [Welkom](https://github.com/ArisRosbach/blokTech/wiki/Welkom)
+
 ## Concept
 * [Debrief](https://github.com/ArisRosbach/blokTech/wiki/Debrief)
 * [Ideeën en Concepten](https://github.com/ArisRosbach/blokTech/wiki/Idee%C3%ABn-en-Concepten)

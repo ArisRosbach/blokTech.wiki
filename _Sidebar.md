@@ -1,5 +1,5 @@
 # Inhoudsopgave:
-* [Welkom](https://github.com/ArisRosbach/blokTech/wiki/Welkom)
+* [Welkom](https://github.com/ArisRosbach/blokTech/wiki/Home)
 
 ## Concept
 * [Debrief](https://github.com/ArisRosbach/blokTech/wiki/Debrief)

@@ -13,7 +13,7 @@ https://www.digitalocean.com/community/tutorials/linting-and-formatting-with-esl
 https://eslint.org/docs/user-guide/getting-started 
 
 **Formatters** <br>
-Een formatter zorgt ervoor dat je code er automatisch mooi uit komt te zien. Ik heb in mijn wiki pagina [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor) heb ik al eerder benoemd dat ik de extention _Beautify_ heb geïnstalleerd. Dit is een voorbeeld van een formatter. Wanneer ik “Shift + Alt + F” intik wordt mijn code automatisch netjes gemaakt. Denk hierbij vooral aan inspringingen. 
+Een formatter zorgt ervoor dat je code er automatisch mooi uit komt te zien. Ik heb in mijn wiki pagina [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor) al eerder benoemd dat ik de extention _Beautify_ heb geïnstalleerd. Dit is een voorbeeld van een formatter. Wanneer ik “Shift + Alt + F” intik wordt mijn code automatisch netjes gemaakt. Denk hierbij vooral aan inspringingen. 
 
 Door een formatter te gebruiken zorg je ervoor dat je code overdraagbaar wordt. Anderen kunnen je code gemakkelijker begrijpen wanneer deze is gemaakt volgens bepaalde code regels. Maar niet alleen het begrijpen wordt er makkelijker van, zo kunnen andere ontwikkelaars ook verder met jouw code werken. Vooral handig wanneer je in een team samenwerkt aan 1 applicatie.
 

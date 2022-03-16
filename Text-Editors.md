@@ -3,6 +3,10 @@ Er is veel keuze tussen verschillende text editors. Waarom heb jij gekozen voor 
 Daarnaast zijn er talloze tools en extensies beschikbaar die je helpen betere code te schrijven. Onderzoek de wereld van ontwikkelingstools. Beschrijf waarom jij ze nuttig vind om te gebruiken tijdens je eigen werk, of waarom niet.
 
 **Code Editors** <br>
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/bannerVSCode.png" />
+</p>
+
 [Visual Studio Code](https://code.visualstudio.com/): <br>
 VSCode is eigendom van Microsoft en is een open source code-editor. <br>
 Hieronder benoem ik de belangrijkste voordelen van Visual Studio Code:
@@ -12,6 +16,11 @@ Hieronder benoem ik de belangrijkste voordelen van Visual Studio Code:
 -	VSCode is gericht op JavaScript-ontwikkelaars. 
 -	Daarnaast is het ook erg handig in gebruik in combinatie met node.js. Aangezien er binnen dit project veel gebruik zal worden gemaakt van JavaScript en node.js is dit dus een prima editor. 
 -	Het is geen zwaar programma waardoor het op heel veel besturingssystemen kan draaien. 
+<br><br>
+
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/bannerAtom.png" />
+</p>
 
 [Atom](https://atom.io/): <br>
 Atom is een andere gratis en net als VSCode een open source code-editor. Atom is oorspronkelijk ontwikkeld door GitHub maar is nu net als VSCode van Windows. <br>

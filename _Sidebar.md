@@ -16,6 +16,7 @@
 ## Server-side
 * [Template engine](https://github.com/ArisRosbach/blokTech/wiki/Template-Engine)
 * [Database Structure](https://github.com/ArisRosbach/blokTech/wiki/Database-Structure)
+* [HTTP Methods](https://github.com/ArisRosbach/blokTech/wiki/HTTP-Methods)
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/ArisRosbach/blokTech/wiki/Progressive-Enhancement)

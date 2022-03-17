@@ -26,7 +26,10 @@ In de onderstaande tabel heb ik een vergelijking gemaakt tussen de twee hosting 
 
 <br> Beide hostingplatformen hebben veel voordelen. <br>
 Toch gaat mijn voorkeur naar Heroku. Wat mij het meeste aanspreekt is dat bij Heroku je je niet hoeft te focussen op het onderhouden van hele servers. Aangezien ik deze gehele applicatie maken al knap lastig vond wil ik het even rustig houden en mijn focus behouden op het maken en verbeteren van mijn applicatie. <br>
-Daarom kies ik ervoor om mijn project te hosten op Heroku. Hier zijn ook genoeg bronnen met stappenplannen voor te vinden. Dus het implementeren met GitHub zal hierdoor goed te doen zijn.
+Daarom kies ik ervoor om mijn project te hosten op Heroku. <br>
+Hier vind je de link naar mijn applicatie op Heroku:<br>
+https://pawfinder-aris.herokuapp.com/ <br>
+Er waren genoeg stappenplannen en video's te vinden voor het implementeren met GitHub. Hierdoor is het online zetten goed te doen geweest. Nu kan iedereen bij mijn applicatie.
 
 https://www.digitalocean.com/ <br>
 https://www.heroku.com/what <br>

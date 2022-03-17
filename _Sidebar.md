@@ -30,3 +30,4 @@
 
 ## Meta
 * [Progress](https://github.com/ArisRosbach/blokTech/wiki/Progress)
+* [Resources](https://github.com/ArisRosbach/blokTech/wiki/Resources)

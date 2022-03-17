@@ -26,6 +26,7 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/ArisRosbach/blokTech/wiki/Progressive-Enhancement)
 * [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
+* [JavaScript concepts](https://github.com/ArisRosbach/blokTech/wiki/JavaScript-concepts)
 
 ## Meta
 * [Progress](https://github.com/ArisRosbach/blokTech/wiki/Progress)

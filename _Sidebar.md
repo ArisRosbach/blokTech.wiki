@@ -11,7 +11,7 @@
 ## Configuration
 * [README & LICENSE](https://github.com/ArisRosbach/blokTech/wiki/README-&-LICENSE)
 * [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
-* [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor)
+* [Text Editors](https://github.com/ArisRosbach/blokTech/wiki/text-editors)
 * [CLI](https://github.com/ArisRosbach/blokTech/wiki/Command-Line-Interface)
 * [Linters & Formatters](https://github.com/ArisRosbach/blokTech/wiki/Linters-&-Formatters)
 * [Deployment](https://github.com/ArisRosbach/blokTech/wiki/Deployment)

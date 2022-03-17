@@ -3,16 +3,15 @@ Deploy je web-app op een hostingservice. Hierdoor kunnen anderen je applicatie o
 Hiervoor zijn verschillende opties. Bekijk welke jij het beste vind om te gebruiken.
 
 Er werdt me aageraden om te kijken naar de volgende: <br>
-[DigitalOcean](https://www.digitalocean.com/) en  [Heroku](https://devcenter.heroku.com/). <br>
+[Heroku](https://devcenter.heroku.com/) en [DigitalOcean](https://www.digitalocean.com/). <br>
 
 <p align="center">
   <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/bannerDeployment.png" />
 </p>
 
-<br>
-Digital Ocean biedt cloud computing technologies aan. Met DigitalOcean kun je applicaties implementeren via haar diensten. Dit is dan ook 1 van de grootste cloudhostingbedrijven. 
+<br>Heroku is verwijst naar een cloudhostingplatform als een service. Ontwikkelaars hoeven zich geen zorgen te maken over de infrastructuur. Zij hoeven zich daardoor alleen maar te focussen op de ontwikkeling van de app. 
 
-Heroku is verwijst naar een cloudhostingplatform als een service. Ontwikkelaars hoeven zich geen zorgen te maken over de infrastructuur. Zij hoeven zich daardoor alleen maar te focussen op de ontwikkeling van de app. <br><br>
+Digital Ocean biedt cloud computing technologies aan. Met DigitalOcean kun je applicaties implementeren via haar diensten. Dit is dan ook 1 van de grootste cloudhostingbedrijven.<br><br>
 
 In de onderstaande tabel heb ik een vergelijking gemaakt tussen de twee hosting bedrijven. Hierdoor kun je goed het verschil zien tussen Heroku en DigitalOcean.
 |Heroku	| DigitalOcean | 

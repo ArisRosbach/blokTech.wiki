@@ -15,6 +15,7 @@
 * [CLI](https://github.com/ArisRosbach/blokTech/wiki/Command-Line-Interface)
 * [Coding standards](https://github.com/ArisRosbach/blokTech/wiki/Coding-standards)
 * [Linters & Formatters](https://github.com/ArisRosbach/blokTech/wiki/Linters-&-Formatters)
+* [Refactor](https://github.com/ArisRosbach/blokTech/wiki/Refactor)
 * [Deployment](https://github.com/ArisRosbach/blokTech/wiki/Deployment)
 
 ## Server-side

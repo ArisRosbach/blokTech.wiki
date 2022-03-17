@@ -19,7 +19,7 @@
 * [Deployment](https://github.com/ArisRosbach/blokTech/wiki/Deployment)
 
 ## Server-side
-* [Template engine](https://github.com/ArisRosbach/blokTech/wiki/Template-Engine)
+* [Template engine](https://github.com/ArisRosbach/blokTech/wiki/template-engines)
 * [Database Structure](https://github.com/ArisRosbach/blokTech/wiki/Database-Structure)
 * [HTTP Methods](https://github.com/ArisRosbach/blokTech/wiki/HTTP-Methods)
 

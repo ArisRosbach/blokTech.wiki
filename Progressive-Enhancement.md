@@ -12,10 +12,21 @@ Hier wil ik me binnen mijn applicatie op gaan richten. Wanneer een gebruiker een
 
 Dit kun je voor elkaar krijgen met het HTML element _required_. Dit zet je in de input neer. Wanneer er dan op de submit button wordt geklikt zal er een standaard melding komen met dat je eerst een optie moet selecteren of een veld moet invullen. Vervolgens kun je in de css met _:valid_ en _:invalid_ deze errors nog extra vormgeven. <br>
 HTML wordt haast overal door ondersteund dus zal elke gebruiker van de applicatie gebruik kunnen maken van het formulier en daar bijbehorende foutmeldingen ontvangen. <br> 
+Zo ziet de applicatie eruit zonder ondersteuning van JavaScript:
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/PEHtml.png" />
+</p>
+
 Daarna kun je _required_ overschrijven met JavaScript. Dit doe je met behulp van _.removeAttribute_. Want wanneer JavaScript wel ondersteund wordt wil je de gebruikerservaring verbeteren met JavaScript. <br>
 Met JavaScript kun je namelijk extra goed zo’n submit button tegenhouden en nagaan of er nog iets ontbreekt aan het formulier. Daarnaast kun je er extra vormgeving aan toevoegen met EventListeners en de bijbehorende classes in de CSS. 
  <br>
-Wanneer JavaScript wel ondersteund wordt zal de gebruikerservaring nog progressiever verbeterd worden. 
+Wanneer JavaScript wel ondersteund wordt zal de gebruikerservaring nog progressiever verbeterd worden. <br>
+Hieronder zie je de applicatie met JavaScript:
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/PEJavaScript.png" />
+</p>
+
+Als laatst wil ik benoemen dat ik ook alle asieldieren naast elkaar geplaatst. Zo kan een gebruiker hier doorheen scrollen. Nu komt hier verder geen JavaScript bij kijken, maar deze is wel haast progressive enhancement te noemen. Wanneer je op een mobiel de applicatie gebruikt kun je deze met je vinger bedienen. Wanneer je op een laptop bekijkt kan je met je muis de scrollbar bedienen maar daarnaast kun je ook door de dieren scrollen met je toetsenbord. Dus wanneer je niet werkt met een muis of touchpad kun je alsnog scrollen langs alle dieren waarmee je een match kunt krijgen.
 
 https://www.quirksmode.org/blog/archives/2021/02/progressive_enh_1.html <br>
 https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/ <br>

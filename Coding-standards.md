@@ -33,7 +33,7 @@ Daaronder zijn soms sub kopjes te vinden. Dit doe ik vooral bij de matches.hbs o
 }
 ```
 
-In het onderdeel Text Editors benoem ik dat ik van de VSCode extensie Beautify gebruik maak. Deze bevat een vastgelegde coding standard. Dus wanneer ik mijn code formatteer met Beautify zijn alle inspringingen gedaan volgens die standaarden. Dit geld voor zowel de HTML, CSS als de JavaScript bestanden.
+In het onderdeel [Text Editors](https://github.com/ArisRosbach/blokTech/wiki/text-editors) benoem ik dat ik van de VSCode extensie Beautify gebruik maak. Deze bevat een vastgelegde coding standard. Dus wanneer ik mijn code formatteer met Beautify zijn alle inspringingen gedaan volgens die standaarden. Dit geld voor zowel de HTML, CSS als de JavaScript bestanden.
 
 Als laatste wil ik benoemen dat in de .js bestanden alle constanten een heldere naam hebben zodat ik weet wat ik er mee aanroep. <br>
 Wanneer er methodes, functions, constanten of andere voor mij in eerste instantie onbekende dingen worden gebruikt zal dit worden toegelicht met een comment. Het liefst in 1 zin zodat dit direct duidelijk is en er niet een geheel boekwerk hoeft worden geschreven.

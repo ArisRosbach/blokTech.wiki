@@ -3,8 +3,10 @@ Doe onderzoek naar de basisprincipes van de Terminal. Weet hoe je ermee moet omg
 
 Eerst is het belangrijk om te weten wat een command line interface is. De afkorting die vaak wordt gebruikt is CLI.  Dit is een op tekst gebaseerde user interface die je kunt gebruiken om programma’s te runnen, documenten en mappen binnen je computer kunt beheren en kunt interacteren met je computer. <br>
 Een CLI accepteren invoeropdrachten die worden ingevoerd via het toetsenbord. De opdracht die bij de opdrachtprompt wordt aangeroepen wordt vervolgens uitgevoerd door de computer. Belangrijk om te weten is dat alle commands in kleine letters moeten worden geschreven.
-
-Maar zou je een CLI gebruiken? Met een CLI kun je veel meer gedetailleerde commando’s geven en uit laten voeren. Vooral als je een ontwikkelaar bent van programma’s, applicaties, etc. dan kan het voordelig zijn om met een CLI te werken. Hiermee kun je echt een goed beheer van al je documenten houden. <br>
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/bannerCLI.png" />
+</p>
+Maar waarom zou je een CLI gebruiken? Met een CLI kun je veel meer gedetailleerde commando’s geven en uit laten voeren. Vooral als je een ontwikkelaar bent van programma’s, applicaties, etc. dan kan het voordelig zijn om met een CLI te werken. Hiermee kun je echt een goed beheer van al je documenten houden. <br>
 Als je gewoon een gebruiker bent van een laptop moet je wel goed overwegen of je niet gewoon voldoende hebt aan een verkenner waarin je al je mappen met documenten kunt onderhouden. Want voor CLI moet je echt begrijpen hoe je deze moet gebruiken en welke commando’s er allemaal zijn. Om dit goed te leren moet je er veel tijd insteken. 
 
 In de onderstaande tabel vind je de commando’s die handig zijn om te weten, beheersen en begrijpen als je wel gebruik wilt maken van een CLI. 

@@ -22,3 +22,7 @@ Dit zijn JavaScript functies die zijn gedefinieerd als expressies die onmiddelli
 
 _Async & await:_ <br>
 Het houd eigenlijk in dat je met het aanroepen hiervan de computer laat stoppen en wachten tot er iets is opgelost. Het biedt een manier om asynchrone werking meer synchroon te houden. Je kunt het bijvoorbeeld uitvoeren als je data volledig wilt laden voordat deze naar de weergave wordt gepusht. 
+
+https://www.geeksforgeeks.org/7-javascript-concepts-that-every-developer-must-know/ <br>
+https://javascript.plainenglish.io/4-javascript-concepts-that-every-developer-should-know-a20f0d4c9dd8 <br>
+https://insights.stackoverflow.com/survey/2019 

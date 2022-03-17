@@ -19,6 +19,9 @@ Je kan een License kiezen door na te denken wat je wilt dat er gebeurt met je pr
 Je kan ook een MIT License kiezen, deze zijn kort maar krachtig beschreven. Het zorgt ervoor dat mensen haast alles met je project kunnen doen. Dus zowel meebouwen als closedsource versies distribueren. 
 
 Binnen mijn project vind je een [GNU General Public License v3.0](https://github.com/ArisRosbach/blokTech/blob/main/LICENSE). Ook hiermee laat je bijna iedereen alles kunnen doen met je project alleen mogen ze geen closedsource versies distribueren. Hierbij geef je aan dat je het belangrijk vind dat verbeteringen worden gedeeld.
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/bannerLicense.png" />
+</p>
 
 https://github.com/othneildrew/Best-README-Template <br>
 https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/ <br> 

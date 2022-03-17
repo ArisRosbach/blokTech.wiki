@@ -1,4 +1,4 @@
-# Hi!
+# Welkom!
 Welkom in de wiki van deze repository!
 
 ## Wat ga je hier vinden

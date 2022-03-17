@@ -27,6 +27,9 @@ Hieronder zie je de applicatie met JavaScript:
 </p>
 
 Als laatst wil ik benoemen dat ik ook alle asieldieren naast elkaar geplaatst. Zo kan een gebruiker hier doorheen scrollen. Nu komt hier verder geen JavaScript bij kijken, maar deze is wel haast progressive enhancement te noemen. Wanneer je op een mobiel de applicatie gebruikt kun je deze met je vinger bedienen. Wanneer je op een laptop bekijkt kan je met je muis de scrollbar bedienen maar daarnaast kun je ook door de dieren scrollen met je toetsenbord. Dus wanneer je niet werkt met een muis of touchpad kun je alsnog scrollen langs alle dieren waarmee je een match kunt krijgen.
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/asieldierenApplicatie.png" />
+</p>
 
 https://www.quirksmode.org/blog/archives/2021/02/progressive_enh_1.html <br>
 https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/ <br>

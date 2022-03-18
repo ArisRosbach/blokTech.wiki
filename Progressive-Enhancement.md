@@ -26,6 +26,11 @@ Hieronder zie je de applicatie met JavaScript:
   <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/PEJavaScript.png" />
 </p>
 
+Hiervoor benoemde ik ook dat het dus progressive enhancement is als je een font gebruikt en deze niet ondersteund wordt, je een back-up font kunt definiëren. Zelf heb ik dit ook toegepast. Zo maak ik gebruik van een font uit Google Fonts. Dit is het font genaamd [Inter](https://fonts.google.com/specimen/Inter). Deze kan echter niet ondersteund worden door elk device, daarom heb ik als back-up font Arial gekozen en anders sans-serif. Dit is omdat deze heel erg lijken op het font Inter en haast ondersteund worden door elk device wanneer Inter niet geladen kan worden.
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/asieldierenApplicatie.png" />
+</p>
+
 Als laatst wil ik benoemen dat ik ook alle asieldieren naast elkaar geplaatst. Zo kan een gebruiker hier doorheen scrollen. Nu komt hier verder geen JavaScript bij kijken, maar deze is wel haast progressive enhancement te noemen. Wanneer je op een mobiel de applicatie gebruikt kun je deze met je vinger bedienen. Wanneer je op een laptop bekijkt kan je met je muis de scrollbar bedienen maar daarnaast kun je ook door de dieren scrollen met je toetsenbord. Dus wanneer je niet werkt met een muis of touchpad kun je alsnog scrollen langs alle dieren waarmee je een match kunt krijgen.
 <p align="center">
   <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/asieldierenApplicatie.png" />
@@ -35,4 +40,6 @@ https://www.quirksmode.org/blog/archives/2021/02/progressive_enh_1.html <br>
 https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/ <br>
 https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/ <br>
 https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/required <br>
-https://www.codeproject.com/Tips/757446/Removing-HTML-Required-Attribute-with-JavaScript
+https://www.codeproject.com/Tips/757446/Removing-HTML-Required-Attribute-with-JavaScript <br>
+https://fonts.google.com/specimen/Inter <br>
+https://www.pluralsight.com/blog/creative-professional/meaning-behind-chosen-typeface 

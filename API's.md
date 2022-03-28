@@ -13,7 +13,11 @@ Aangezien alle dieren op het moment al voorzien zijn van afbeeldingen en data vi
 Als je toch bij deze applicatie bent beland maar je bent niet opzoek naar een asieldier kun je altijd nog kijken naar dieren die totaal geen huisdieren zijn. Hiervoor zal ik de [Zoo Animal API]( https://zoo-animal-api.herokuapp.com/) gebruiken. <br>
 Hierbij zal ik me richten op de naam van het dier, een bijbehorende afbeelding en de leeftijd, om zo ook nog een leuk feitje te geven over dit het dier. De rest van de informatie is in het Engels dus met die data kan ik niet veel meer. Vandaar de leeftijd. <br>
 Dit is er als volgt uit komen te zien:
-
+<br><br>
+<p align="center">
+  <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/dierentuindierenAPI.PNG" />
+</p>
+<br>
 
 https://www.mulesoft.com/resources/api/what-is-an-api <br>
 https://www.youtube.com/watch?v=s7wmiS2mSXY <br>

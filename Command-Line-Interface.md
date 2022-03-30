@@ -1,14 +1,18 @@
-**Opdracht:** <br>
+## De opdracht
 Doe onderzoek naar de basisprincipes van de Terminal. Weet hoe je ermee moet omgaan en met welke commando’s je er doorheen kunt navigeren.
 
+## Wat is een CLI
 Eerst is het belangrijk om te weten wat een command line interface is. De afkorting die vaak wordt gebruikt is CLI.  Dit is een op tekst gebaseerde user interface die je kunt gebruiken om programma’s te runnen, documenten en mappen binnen je computer kunt beheren en kunt interacteren met je computer. <br>
 Een CLI accepteren invoeropdrachten die worden ingevoerd via het toetsenbord. De opdracht die bij de opdrachtprompt wordt aangeroepen wordt vervolgens uitgevoerd door de computer. Belangrijk om te weten is dat alle commands in kleine letters moeten worden geschreven.
 <p align="center">
   <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/bannerCLI.png" />
 </p>
+
+## Waarom een CLI
 Maar waarom zou je een CLI gebruiken? Met een CLI kun je veel meer gedetailleerde commando’s geven en uit laten voeren. Vooral als je een ontwikkelaar bent van programma’s, applicaties, etc. dan kan het voordelig zijn om met een CLI te werken. Hiermee kun je echt een goed beheer van al je documenten houden. <br>
 Als je gewoon een gebruiker bent van een laptop moet je wel goed overwegen of je niet gewoon voldoende hebt aan een verkenner waarin je al je mappen met documenten kunt onderhouden. Want voor CLI moet je echt begrijpen hoe je deze moet gebruiken en welke commando’s er allemaal zijn. Om dit goed te leren moet je er veel tijd insteken. 
 
+## Commando's
 In de onderstaande tabel vind je de commando’s die handig zijn om te weten, beheersen en begrijpen als je wel gebruik wilt maken van een CLI. 
 
 |Command |Beschrijving |
@@ -29,6 +33,7 @@ In de onderstaande tabel vind je de commando’s die handig zijn om te weten, be
 |`install` |“install” <br>Wanneer je iets wilt installeren geef je dat met deze commando aan. |
 |`whoami` |“who am I” <br>Geeft weer welke username je op dat moment gebruikt, vooral handig als je meerdere accounts hebt binnen je computer. |
 
+### Git commando's
 Naast deze basis commando’s heb je ook git commando’s. Deze gebruik je wanneer je gebruik maakt van git en GitHub. <br>
 Hieronder vind je de belangrijkste Git commando’s om te weten, beheersen en begrijpen.
 
@@ -42,8 +47,7 @@ Hieronder vind je de belangrijkste Git commando’s om te weten, beheersen en be
 |`git push` |Wanneer je je wijzigingen hebt gecommit kun je deze naar je GitHub versturen. |
 |`git pull` |Met deze commando kun je updates van je GitHub ophalen. |
 
-<br>
-
+## Bronnen
 https://innov8ion.nl/blog/wat-is-een-command-line-interface-en-waarom-heb-ik-er-een-nodig-2 <br>
 https://www.techtarget.com/searchwindowsserver/definition/command-line-interface-CLI <br>
 https://ubuntu.com/tutorials/command-line-for-beginners#1-overview <br>

@@ -1,10 +1,12 @@
-**Opdracht:** <br>
+## De opdracht
 De code die je schrijft moet worden uitgevoerd door computers, maar de code zelf wordt gelezen door mensen. Daarom is het belangrijk dat je code gemakkelijk te lezen. Ga terug naar je code en zorg ervoor dat deze makkelijker te begrijpen zijn voor “buitenstaanders” van je project. <br>
 Refactor delen van je JavaSript code. Haal alle verdere code weg die je niet meer nodig hebt. Documenteer de verschillen.
 
+## Mijn uitvoering
 Zoals hierboven al werd uitgelegd is het van essentieel belang dat je code leesbaar is. De manier waarop ik dit wil doen is met duidelijke comments. Zo is deze vaak nog in steekwoorden geschreven zodat alleen ik het begrijp of ontbreekt het gewoon helemaal.
 Daarnaast wil ik de code formatten met _Beautify_ en met ESLint wil ik alle kleine fouten eruit halen. Zoals constanten die ik niet gebruik en leestekens die ik ben vergeten.
 
+### De eerste aanpassing
 In de index.js vond je eerst de volgende constante:
 ```
 const {utilsDB} = require('./utils/db')
@@ -18,7 +20,8 @@ const {
 ```
 Op deze manier is dat duidelijker geworden.
 
-<br>De volgende code wordt uitgevoerd wanneer je de applicatie laad:
+### De tweede aanpassing
+De volgende code wordt uitgevoerd wanneer je de applicatie laad:
 ```
 app.get("/", async (req, res) => {
 
@@ -46,7 +49,8 @@ app.get("/", async (req, res) => {
 ```
 Dat de code langer wordt maakt hierbij niet uit. De comments zorgen voor duidelijkere leesbaarheid en de code staat nu volgens de duidelijke standaard van _Beautify_.
 
-<br>Bij het document script.js heb ik de volgende constanten aangemaakt:
+### De derde aanpassing
+Bij het document script.js heb ik de volgende constanten aangemaakt:
 ```
 const form = document.querySelector('#matches section:first-of-type form');
 const fieldset = document.querySelector('#matches section:first-of-type fieldset');
@@ -68,7 +72,8 @@ const buttonOverig = document.getElementById('overig');
 ```
 Op deze manier voeldoen de naamgevingen aan mijn coding standards. Daarnaast zijn de overbodige constanten weggehaald. En de extra comment zorgt voor meer duidelijkheid over de constanten. 
 
-<br>Wanneer ik de ESLint run op mijn index.js krijg ik veel kleine foutjes te zien. Hier zie je de eerste daarvan:
+### ESLint
+Wanneer ik de ESLint run op mijn index.js krijg ik veel kleine foutjes te zien. Hier zie je de eerste daarvan:
 <p align="center">
   <img width="70%" src="https://github.com/ArisRosbach/blokTech/blob/main/images/errorESLint.PNG" />
 </p> 
@@ -99,8 +104,10 @@ const bodyParser = require("body-parser");
 const PORT = process.env.PORT || 8000;
 ```
 
-<br>Nu ik zo heb gewerkt met de ESLint merk ik dat ik daarmee kleine foutjes die ik zelf anders over het hoofd had gezien makkelijk kan opsporen en oplossen. <br>
+## Conclusie
+Nu ik zo heb gewerkt met de ESLint merk ik dat ik daarmee kleine foutjes die ik zelf anders over het hoofd had gezien makkelijk kan opsporen en oplossen. <br>
 Daarnaast zijn de comments in dit project nu veel duidelijker. Ik heb het dan ook aan klasgenoten laten zien en die gaven aan dat ook zij nu begrepen wat er in bepaalde functies en constanten gebeurd. 
 
+## Bronnen
 https://eslint.org/docs/user-guide/getting-started <br>
 https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
